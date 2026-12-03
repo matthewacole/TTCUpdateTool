@@ -2,7 +2,7 @@
   "header": {
     "gtfsRealtimeVersion": "2.0",
     "incrementality": "FULL_DATASET",
-    "timestamp": "1796179041"
+    "timestamp": "1796259776"
   },
   "entity": [
     {
@@ -96,6 +96,35 @@
       }
     },
     {
+      "id": "DevAPI-7DED5736-676E-4870-9763-8D644F8F6896",
+      "alert": {
+        "informedEntity": [
+          {
+            "agencyId": "1",
+            "routeId": "160"
+          }
+        ],
+        "cause": "UNKNOWN_CAUSE",
+        "effect": "UNKNOWN_EFFECT",
+        "headerText": {
+          "translation": [
+            {
+              "text": "160 Bathurst North: Detour north",
+              "language": "en"
+            }
+          ]
+        },
+        "descriptionText": {
+          "translation": [
+            {
+              "text": "160 Bathurst North: Detour northbound via Promenade Cir, E Promenade, Centre Ave and New Westminster Dr due to construction.",
+              "language": "en"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "DevAPI-43495798-AC4F-433E-B08C-A15A8A7A676A",
       "alert": {
         "informedEntity": [
@@ -118,6 +147,35 @@
           "translation": [
             {
               "text": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
+              "language": "en"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "DevAPI-DFD28977-21F7-4CB9-893B-CDCE72ADE1CC",
+      "alert": {
+        "informedEntity": [
+          {
+            "agencyId": "1",
+            "routeId": "23"
+          }
+        ],
+        "cause": "UNKNOWN_CAUSE",
+        "effect": "UNKNOWN_EFFECT",
+        "headerText": {
+          "translation": [
+            {
+              "text": "23 Dawes: Detour via Main St, Do",
+              "language": "en"
+            }
+          ]
+        },
+        "descriptionText": {
+          "translation": [
+            {
+              "text": "23 Dawes: Detour via Main St, Doncaster Ave, Barrington Ave and Secord Ave due to construction.",
               "language": "en"
             }
           ]
@@ -223,28 +281,44 @@
       }
     },
     {
-      "id": "DevAPI-3A1A62DF-2B9E-4B47-B8A1-2C1D47FDD22B",
+      "id": "DevAPI-87C9D418-E59C-420C-A747-9A3A5AFDCA52",
       "alert": {
         "informedEntity": [
           {
             "agencyId": "1",
-            "routeId": "14"
+            "routeId": "149"
           },
           {
             "agencyId": "1",
-            "routeId": "11"
+            "routeId": "48"
           },
           {
             "agencyId": "1",
-            "routeId": "320"
+            "routeId": "73"
           },
           {
             "agencyId": "1",
-            "routeId": "28"
+            "routeId": "315"
           },
           {
             "agencyId": "1",
-            "routeId": "97"
+            "routeId": "66"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "300"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "76"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "15"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "373"
           }
         ],
         "cause": "UNKNOWN_CAUSE",
@@ -252,7 +326,7 @@
         "headerText": {
           "translation": [
             {
-              "text": "Davisville: Elevator 17Y1L out o",
+              "text": "Royal York: Elevator 14B2L out o",
               "language": "en"
             }
           ]
@@ -260,7 +334,88 @@
         "descriptionText": {
           "translation": [
             {
-              "text": "Davisville: Elevator out of service between Davisville Ave south side entrance and concourse due to a technical problem.",
+              "text": "Royal York: Elevator out of service between west concourse and Line 2 westbound platform while we perform maintenance.",
+              "language": "en"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "DevAPI-906D52E9-CB02-4591-BB25-E192C6110D8E",
+      "alert": {
+        "informedEntity": [
+          {
+            "agencyId": "1",
+            "routeId": "101"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "119"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "329"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "104"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "160"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "184"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "396"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "996"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "29"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "118"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "165"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "96"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "120"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "929"
+          }
+        ],
+        "cause": "UNKNOWN_CAUSE",
+        "effect": "UNKNOWN_EFFECT",
+        "headerText": {
+          "translation": [
+            {
+              "text": "Wilson: Elevator 8S3L out of ser",
+              "language": "en"
+            }
+          ]
+        },
+        "descriptionText": {
+          "translation": [
+            {
+              "text": "Wilson: Elevator out of service between concourse, lower bus platform and upper bus platform while we perform maintenance.",
               "language": "en"
             }
           ]
@@ -321,76 +476,6 @@
       }
     },
     {
-      "id": "DevAPI-C9B8E8F0-8BD3-43AE-8AAA-A7036261FB8C",
-      "alert": {
-        "informedEntity": [
-          {
-            "agencyId": "1",
-            "routeId": "334"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "354"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "11"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "34"
-          }
-        ],
-        "cause": "UNKNOWN_CAUSE",
-        "effect": "UNKNOWN_EFFECT",
-        "headerText": {
-          "translation": [
-            {
-              "text": "Leaside: Elevator ELV03-C out of",
-              "language": "en"
-            }
-          ]
-        },
-        "descriptionText": {
-          "translation": [
-            {
-              "text": "Leaside: Elevator out of service between Eglinton Avenue south side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 2, 2026.",
-              "language": "en"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "DevAPI-AEE63905-D52C-450B-8406-B40531663871",
-      "alert": {
-        "informedEntity": [
-          {
-            "agencyId": "1",
-            "routeId": "29"
-          }
-        ],
-        "cause": "UNKNOWN_CAUSE",
-        "effect": "UNKNOWN_EFFECT",
-        "headerText": {
-          "translation": [
-            {
-              "text": "29 Dufferin: Detour via Manitoba",
-              "language": "en"
-            }
-          ]
-        },
-        "descriptionText": {
-          "translation": [
-            {
-              "text": "29 Dufferin: Detour via Manitoba Dr due to construction.",
-              "language": "en"
-            }
-          ]
-        }
-      }
-    },
-    {
       "id": "DevAPI-B92AA726-C18D-4D57-9DDB-7198D18222D9",
       "alert": {
         "informedEntity": [
@@ -414,35 +499,6 @@
           "translation": [
             {
               "text": "Please look both ways for cyclists before exiting.",
-              "language": "en"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "DevAPI-626773E5-BB1F-473F-A55F-8B00802EC09A",
-      "alert": {
-        "informedEntity": [
-          {
-            "agencyId": "1",
-            "routeId": "116"
-          }
-        ],
-        "cause": "UNKNOWN_CAUSE",
-        "effect": "UNKNOWN_EFFECT",
-        "headerText": {
-          "translation": [
-            {
-              "text": "116 Morningside: Detour via Guil",
-              "language": "en"
-            }
-          ]
-        },
-        "descriptionText": {
-          "translation": [
-            {
-              "text": "116 Morningside: Detour via Guildwood Pkwy, Poplar Rd and Gardentree St due to defective railway crossing arms.",
               "language": "en"
             }
           ]
@@ -636,20 +692,12 @@
       }
     },
     {
-      "id": "DevAPI-911F02F0-0E09-4EDD-A972-66C5DC91BEBA",
+      "id": "DevAPI-7EE590F8-8C1A-4B4C-829A-FBE320416D5A",
       "alert": {
         "informedEntity": [
           {
             "agencyId": "1",
-            "routeId": "31"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "51"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "300"
+            "routeId": "505"
           }
         ],
         "cause": "UNKNOWN_CAUSE",
@@ -657,7 +705,7 @@
         "headerText": {
           "translation": [
             {
-              "text": "Greenwood: Elevator 10D1L out of",
+              "text": "505 Dundas: Streetcars are not s",
               "language": "en"
             }
           ]
@@ -665,7 +713,40 @@
         "descriptionText": {
           "translation": [
             {
-              "text": "Greenwood: Elevator out of service Street to Concourse to Line 2 Kennedy Platform while we perform maintenance.",
+              "text": "505 Dundas: Streetcars are not stopping near Dundas St East at Yonge St - Dundas Station due to a security incident.",
+              "language": "en"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "DevAPI-A9470D42-2825-470C-98C7-DDF877B086E5",
+      "alert": {
+        "informedEntity": [
+          {
+            "agencyId": "1",
+            "routeId": "300"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "47"
+          }
+        ],
+        "cause": "UNKNOWN_CAUSE",
+        "effect": "UNKNOWN_EFFECT",
+        "headerText": {
+          "translation": [
+            {
+              "text": "Lansdowne: Elevator 7B1L out of",
+              "language": "en"
+            }
+          ]
+        },
+        "descriptionText": {
+          "translation": [
+            {
+              "text": "Lansdowne: Elevator out of service between Lansdowne Avenue east side entrance and concourse while we perform maintenance.",
               "language": "en"
             }
           ]
