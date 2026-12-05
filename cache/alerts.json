@@ -2,7 +2,7 @@
   "header": {
     "gtfsRealtimeVersion": "2.0",
     "incrementality": "FULL_DATASET",
-    "timestamp": "1796420332"
+    "timestamp": "1796439963"
   },
   "entity": [
     {
@@ -252,12 +252,12 @@
       }
     },
     {
-      "id": "DevAPI-71AEA7FC-7BE6-4BD8-BD36-A04A5D7FED66",
+      "id": "DevAPI-BD0464AE-C9BB-4777-A3A8-6C79E0BFFA93",
       "alert": {
         "informedEntity": [
           {
             "agencyId": "1",
-            "routeId": "41"
+            "routeId": "52"
           }
         ],
         "cause": "UNKNOWN_CAUSE",
@@ -265,7 +265,7 @@
         "headerText": {
           "translation": [
             {
-              "text": "41 Keele: Detour via Lawrence Av",
+              "text": "52 Lawrence West: Delays between",
               "language": "en"
             }
           ]
@@ -273,7 +273,7 @@
         "descriptionText": {
           "translation": [
             {
-              "text": "41 Keele: Detour via Lawrence Ave W, Culford Rd and Rustic Rd due to a collision.",
+              "text": "52 Lawrence West: Delays between Pearson Airport Terminal 1 (Ground Level Column R4) and Lawrence Station at Bus Bay 1 due to traffic congestion.",
               "language": "en"
             }
           ]
@@ -334,6 +334,35 @@
       }
     },
     {
+      "id": "DevAPI-D314FA0F-D0B2-4EF3-B8E7-A8809384C701",
+      "alert": {
+        "informedEntity": [
+          {
+            "agencyId": "1",
+            "routeId": "952"
+          }
+        ],
+        "cause": "UNKNOWN_CAUSE",
+        "effect": "UNKNOWN_EFFECT",
+        "headerText": {
+          "translation": [
+            {
+              "text": "952 Lawrence West Express: Delay",
+              "language": "en"
+            }
+          ]
+        },
+        "descriptionText": {
+          "translation": [
+            {
+              "text": "952 Lawrence West Express: Delays between Pearson Airport Terminal 1 (Ground Level Column R4) and Lawrence Station at Bus Bay 1 due to traffic congestion.",
+              "language": "en"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "DevAPI-B92AA726-C18D-4D57-9DDB-7198D18222D9",
       "alert": {
         "informedEntity": [
@@ -357,35 +386,6 @@
           "translation": [
             {
               "text": "Please look both ways for cyclists before exiting.",
-              "language": "en"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "DevAPI-BC7CD756-61EB-4B3A-B336-48FB61C6F2FC",
-      "alert": {
-        "informedEntity": [
-          {
-            "agencyId": "1",
-            "routeId": "97"
-          }
-        ],
-        "cause": "UNKNOWN_CAUSE",
-        "effect": "UNKNOWN_EFFECT",
-        "headerText": {
-          "translation": [
-            {
-              "text": "97 Yonge: Delays between Yonge S",
-              "language": "en"
-            }
-          ]
-        },
-        "descriptionText": {
-          "translation": [
-            {
-              "text": "97 Yonge: Delays between Yonge St at St Clair Ave West - St Clair Station and Yonge St at Belmont St due to traffic congestion.",
               "language": "en"
             }
           ]
@@ -467,35 +467,6 @@
       }
     },
     {
-      "id": "DevAPI-14A13DDC-5ADD-4ED0-BEA2-67D5468B7944",
-      "alert": {
-        "informedEntity": [
-          {
-            "agencyId": "1",
-            "routeId": "107"
-          }
-        ],
-        "cause": "UNKNOWN_CAUSE",
-        "effect": "UNKNOWN_EFFECT",
-        "headerText": {
-          "translation": [
-            {
-              "text": "107 Alness-Chesswood: Detour sou",
-              "language": "en"
-            }
-          ]
-        },
-        "descriptionText": {
-          "translation": [
-            {
-              "text": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
-              "language": "en"
-            }
-          ]
-        }
-      }
-    },
-    {
       "id": "DevAPI-B011932D-273A-4794-94DE-4448E4F8B224",
       "alert": {
         "informedEntity": [
@@ -547,6 +518,39 @@
           "translation": [
             {
               "text": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
+              "language": "en"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "DevAPI-51E6861A-14EA-4D47-BD36-2064C87430E1",
+      "alert": {
+        "informedEntity": [
+          {
+            "agencyId": "1",
+            "routeId": "300"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "47"
+          }
+        ],
+        "cause": "UNKNOWN_CAUSE",
+        "effect": "UNKNOWN_EFFECT",
+        "headerText": {
+          "translation": [
+            {
+              "text": "Lansdowne: Elevator 7B2L out of",
+              "language": "en"
+            }
+          ]
+        },
+        "descriptionText": {
+          "translation": [
+            {
+              "text": "Lansdowne: Elevator out of service between concourse and Line 2 (Kipling) westbound while we perform maintenance.",
               "language": "en"
             }
           ]
