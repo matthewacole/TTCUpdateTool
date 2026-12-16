@@ -2,7 +2,7 @@
   "header": {
     "gtfsRealtimeVersion": "2.0",
     "incrementality": "FULL_DATASET",
-    "timestamp": "1797393238"
+    "timestamp": "1797433325"
   },
   "entity": [
     {
@@ -380,24 +380,16 @@
       }
     },
     {
-      "id": "DevAPI-52A971BD-048B-4AB5-9C50-93973E7C2215",
+      "id": "DevAPI-B9F102E1-A429-4F26-BDB7-6CC972C34DCC",
       "alert": {
         "informedEntity": [
           {
             "agencyId": "1",
-            "routeId": "334"
+            "routeId": "18"
           },
           {
             "agencyId": "1",
-            "routeId": "354"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "11"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "34"
+            "routeId": "109"
           }
         ],
         "cause": "UNKNOWN_CAUSE",
@@ -405,7 +397,7 @@
         "headerText": {
           "translation": [
             {
-              "text": "Leaside: Elevator ELV03-C out of",
+              "text": "Yorkdale: Elevator 7S1L out of s",
               "language": "en"
             }
           ]
@@ -413,7 +405,7 @@
         "descriptionText": {
           "translation": [
             {
-              "text": "Leaside: Elevator out of service between Eglinton Avenue south side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 16, 2026.",
+              "text": "Yorkdale: Elevator out of service between concourse and Line 1 centre platform while we perform maintenance.",
               "language": "en"
             }
           ]
@@ -443,6 +435,67 @@
           "translation": [
             {
               "text": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
+              "language": "en"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "DevAPI-8F8D64DE-808A-4253-AFB9-B660D9313F82",
+      "alert": {
+        "informedEntity": [
+          {
+            "agencyId": "1",
+            "routeId": "74"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "162"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "352"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "11"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "320"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "52"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "103"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "952"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "97"
+          }
+        ],
+        "cause": "UNKNOWN_CAUSE",
+        "effect": "UNKNOWN_EFFECT",
+        "headerText": {
+          "translation": [
+            {
+              "text": "Lawrence: Elevator 19Y1L out of",
+              "language": "en"
+            }
+          ]
+        },
+        "descriptionText": {
+          "translation": [
+            {
+              "text": "Lawrence: Elevator out of service between Young Street west side entrance and Concourse while we perform maintenance.",
               "language": "en"
             }
           ]
