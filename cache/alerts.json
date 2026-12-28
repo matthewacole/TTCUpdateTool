@@ -2,7 +2,7 @@
   "header": {
     "gtfsRealtimeVersion": "2.0",
     "incrementality": "FULL_DATASET",
-    "timestamp": "1798456008"
+    "timestamp": "1798493283"
   },
   "entity": [
     {
@@ -223,12 +223,12 @@
       }
     },
     {
-      "id": "DevAPI-A6042021-0848-4EC3-A7BD-1257A31BECCF",
+      "id": "DevAPI-35987C67-E95E-4CDC-AA16-538BDC6E43A5",
       "alert": {
         "informedEntity": [
           {
             "agencyId": "1",
-            "routeId": "62"
+            "routeId": "935"
           }
         ],
         "cause": "UNKNOWN_CAUSE",
@@ -236,7 +236,7 @@
         "headerText": {
           "translation": [
             {
-              "text": "62 Mortimer: Detour via Pape Ave",
+              "text": "935 Jane Express: Detour via Wil",
               "language": "en"
             }
           ]
@@ -244,65 +244,7 @@
         "descriptionText": {
           "translation": [
             {
-              "text": "62 Mortimer: Detour via Pape Ave and Pape Station due to a Toronto fire investigation.",
-              "language": "en"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "DevAPI-1B7CD75D-418C-4B23-A208-2B1B7C45067E",
-      "alert": {
-        "informedEntity": [
-          {
-            "agencyId": "1",
-            "routeId": "300"
-          }
-        ],
-        "cause": "UNKNOWN_CAUSE",
-        "effect": "UNKNOWN_EFFECT",
-        "headerText": {
-          "translation": [
-            {
-              "text": "300 Bloor-Danforth: Detour westb",
-              "language": "en"
-            }
-          ]
-        },
-        "descriptionText": {
-          "translation": [
-            {
-              "text": "300 Bloor-Danforth: Detour westbound via Jones Ave, Gerrard St E, Parliament St and Bloor St E due to a Toronto fire investigation.",
-              "language": "en"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "DevAPI-CBE30B77-0ABE-4F9A-A92C-7B6A9ED67BD8",
-      "alert": {
-        "informedEntity": [
-          {
-            "agencyId": "1",
-            "routeId": "25"
-          }
-        ],
-        "cause": "UNKNOWN_CAUSE",
-        "effect": "UNKNOWN_EFFECT",
-        "headerText": {
-          "translation": [
-            {
-              "text": "25 Don Mills: Detour via Mortime",
-              "language": "en"
-            }
-          ]
-        },
-        "descriptionText": {
-          "translation": [
-            {
-              "text": "25 Don Mills: Detour via Mortimer Ave and Pape Ave due to a Toronto fire investigation.",
+              "text": "935 Jane Express: Detour via Wilson Ave, Keele St and Sheppard Ave W due to a collision.",
               "language": "en"
             }
           ]
@@ -393,35 +335,6 @@
       }
     },
     {
-      "id": "DevAPI-B2739A3D-4B29-48A0-89EF-EA17654A4541",
-      "alert": {
-        "informedEntity": [
-          {
-            "agencyId": "1",
-            "routeId": "925"
-          }
-        ],
-        "cause": "UNKNOWN_CAUSE",
-        "effect": "UNKNOWN_EFFECT",
-        "headerText": {
-          "translation": [
-            {
-              "text": "925 Don Mills Express: Detour vi",
-              "language": "en"
-            }
-          ]
-        },
-        "descriptionText": {
-          "translation": [
-            {
-              "text": "925 Don Mills Express: Detour via Mortimer Ave, Pape Ave and Pape Station due to a Toronto fire investigation.",
-              "language": "en"
-            }
-          ]
-        }
-      }
-    },
-    {
       "id": "DevAPI-15465AB6-CD8A-4C89-9C34-33418038B74B",
       "alert": {
         "informedEntity": [
@@ -480,104 +393,6 @@
       }
     },
     {
-      "id": "DevAPI-3D6C0F79-1298-4D31-8874-D905C9AF21FE",
-      "alert": {
-        "informedEntity": [
-          {
-            "agencyId": "1",
-            "routeId": "304"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "62"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "8"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "322"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "300"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "25"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "505"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "925"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "87"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "305"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "504"
-          }
-        ],
-        "cause": "UNKNOWN_CAUSE",
-        "effect": "UNKNOWN_EFFECT",
-        "headerText": {
-          "translation": [
-            {
-              "text": "Line 2 Bloor-Danforth: Trains ar",
-              "language": "en"
-            }
-          ]
-        },
-        "descriptionText": {
-          "translation": [
-            {
-              "text": "Line 2 Bloor-Danforth: Bypass at Broadview station due to a TFS investigation. Thank you for your patience.",
-              "language": "en"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "DevAPI-4E8780C1-1D15-4A96-8A04-5A05D5AF67E7",
-      "alert": {
-        "informedEntity": [
-          {
-            "agencyId": "1",
-            "routeId": "504"
-          }
-        ],
-        "cause": "UNKNOWN_CAUSE",
-        "effect": "UNKNOWN_EFFECT",
-        "headerText": {
-          "translation": [
-            {
-              "text": "504 King: No service between Kin",
-              "language": "en"
-            }
-          ]
-        },
-        "descriptionText": {
-          "translation": [
-            {
-              "text": "504 King: No service between King St East at Parliament St and Queen St East at Broadview Ave due to a Toronto fire investigation.",
-              "language": "en"
-            }
-          ]
-        }
-      }
-    },
-    {
       "id": "DevAPI-B011932D-273A-4794-94DE-4448E4F8B224",
       "alert": {
         "informedEntity": [
@@ -607,12 +422,16 @@
       }
     },
     {
-      "id": "DevAPI-8E02C5ED-1256-4C85-B6D5-DAF8DF1A493E",
+      "id": "DevAPI-01D96892-FF15-4E46-AB8A-4A37AFE1FD0D",
       "alert": {
         "informedEntity": [
           {
             "agencyId": "1",
-            "routeId": "505"
+            "routeId": "126"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "300"
           }
         ],
         "cause": "UNKNOWN_CAUSE",
@@ -620,7 +439,7 @@
         "headerText": {
           "translation": [
             {
-              "text": "505 Dundas: No service between D",
+              "text": "Christie: Elevator 4B1L out of s",
               "language": "en"
             }
           ]
@@ -628,7 +447,7 @@
         "descriptionText": {
           "translation": [
             {
-              "text": "505 Dundas: No service between Dundas St East at Parliament St and Broadview Station at Bay 6 due to a Toronto fire investigation.",
+              "text": "Christie: Elevator out of service between Christie Street entrance, concourse and Line 2 Kipling (westbound) platform while we perform maintenance.",
               "language": "en"
             }
           ]
@@ -658,64 +477,6 @@
           "translation": [
             {
               "text": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
-              "language": "en"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "DevAPI-60BDC4D5-9C7A-4A59-8367-06DD4B07F187",
-      "alert": {
-        "informedEntity": [
-          {
-            "agencyId": "1",
-            "routeId": "300"
-          }
-        ],
-        "cause": "UNKNOWN_CAUSE",
-        "effect": "UNKNOWN_EFFECT",
-        "headerText": {
-          "translation": [
-            {
-              "text": "300 Bloor-Danforth: Detour eastb",
-              "language": "en"
-            }
-          ]
-        },
-        "descriptionText": {
-          "translation": [
-            {
-              "text": "300 Bloor-Danforth: Detour eastbound via Parliament St, Gerrard St E, Jones Ave and Danforth Ave due to a Toronto fire investigation.",
-              "language": "en"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "DevAPI-209D5DF0-1C50-40D2-8AD7-3FAEF89763E5",
-      "alert": {
-        "informedEntity": [
-          {
-            "agencyId": "1",
-            "routeId": "87"
-          }
-        ],
-        "cause": "UNKNOWN_CAUSE",
-        "effect": "UNKNOWN_EFFECT",
-        "headerText": {
-          "translation": [
-            {
-              "text": "87 Cosburn: Detour via Cosburn A",
-              "language": "en"
-            }
-          ]
-        },
-        "descriptionText": {
-          "translation": [
-            {
-              "text": "87 Cosburn: Detour via Cosburn Ave, Broadview Ave, Mortimer Ave and Pape Ave due to a Toronto fire investigation.",
               "language": "en"
             }
           ]
