@@ -2,9 +2,38 @@
   "header": {
     "gtfsRealtimeVersion": "2.0",
     "incrementality": "FULL_DATASET",
-    "timestamp": "1798682254"
+    "timestamp": "1798708295"
   },
   "entity": [
+    {
+      "id": "DevAPI-C90FAE34-B088-4CD8-AA9A-604C59572EF1",
+      "alert": {
+        "informedEntity": [
+          {
+            "agencyId": "1",
+            "routeId": "301"
+          }
+        ],
+        "cause": "UNKNOWN_CAUSE",
+        "effect": "UNKNOWN_EFFECT",
+        "headerText": {
+          "translation": [
+            {
+              "text": "301, 301B Queen: Detour via Parl",
+              "language": "en"
+            }
+          ]
+        },
+        "descriptionText": {
+          "translation": [
+            {
+              "text": "301, 301B Queen: Detour via Parliament St, Gerrard St E and Coxwell Ave due to a watermain break.",
+              "language": "en"
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "DevAPI-A7A47D84-4C20-4E7B-A011-BE3F74D8425A",
       "alert": {
@@ -268,12 +297,28 @@
       }
     },
     {
-      "id": "DevAPI-555F7534-146E-4B65-B0C2-D762012DCDE8",
+      "id": "DevAPI-2A4E605F-64BD-4BF8-841D-2A6D80ABAFA2",
       "alert": {
         "informedEntity": [
           {
             "agencyId": "1",
-            "routeId": "501"
+            "routeId": "334"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "7"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "34"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "307"
+          },
+          {
+            "agencyId": "1",
+            "routeId": "33"
           }
         ],
         "cause": "UNKNOWN_CAUSE",
@@ -281,7 +326,7 @@
         "headerText": {
           "translation": [
             {
-              "text": "501 Queen: Detour via Gerrard St",
+              "text": "Forest Hill: Elevator ELV02-B ou",
               "language": "en"
             }
           ]
@@ -289,7 +334,7 @@
         "descriptionText": {
           "translation": [
             {
-              "text": "501 Queen: Detour via Gerrard St E and Parliament St due to a watermain break.",
+              "text": "Forest Hill: Elevator out of service between Eglinton Avenue north east side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 31, 2026.",
               "language": "en"
             }
           ]
@@ -350,88 +395,6 @@
       }
     },
     {
-      "id": "DevAPI-C80BB1D6-27BE-46D3-A9B4-77CEB2567E25",
-      "alert": {
-        "informedEntity": [
-          {
-            "agencyId": "1",
-            "routeId": "504"
-          }
-        ],
-        "cause": "UNKNOWN_CAUSE",
-        "effect": "UNKNOWN_EFFECT",
-        "headerText": {
-          "translation": [
-            {
-              "text": "504 King: Detour via Dundas St E",
-              "language": "en"
-            }
-          ]
-        },
-        "descriptionText": {
-          "translation": [
-            {
-              "text": "504 King: Detour via Dundas St E and Parliament St due to a watermain break.",
-              "language": "en"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "DevAPI-3B9E2F7C-0EAF-49C1-8084-F5B073D7DFCC",
-      "alert": {
-        "informedEntity": [
-          {
-            "agencyId": "1",
-            "routeId": "334"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "63"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "90"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "34"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "109"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "363"
-          },
-          {
-            "agencyId": "1",
-            "routeId": "164"
-          }
-        ],
-        "cause": "UNKNOWN_CAUSE",
-        "effect": "UNKNOWN_EFFECT",
-        "headerText": {
-          "translation": [
-            {
-              "text": "Cedarvale: Elevator ELV02-B out",
-              "language": "en"
-            }
-          ]
-        },
-        "descriptionText": {
-          "translation": [
-            {
-              "text": "Cedarvale: Elevator out of service between Line 5 platform, Line 1 northbound platform/east concourse, and upper concourse while we perform maintenance.",
-              "language": "en"
-            }
-          ]
-        }
-      }
-    },
-    {
       "id": "DevAPI-B92AA726-C18D-4D57-9DDB-7198D18222D9",
       "alert": {
         "informedEntity": [
@@ -455,35 +418,6 @@
           "translation": [
             {
               "text": "Please look both ways for cyclists before exiting.",
-              "language": "en"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "DevAPI-311DC834-178E-4B26-9241-E9E1EE632A89",
-      "alert": {
-        "informedEntity": [
-          {
-            "agencyId": "1",
-            "routeId": "512"
-          }
-        ],
-        "cause": "UNKNOWN_CAUSE",
-        "effect": "UNKNOWN_EFFECT",
-        "headerText": {
-          "translation": [
-            {
-              "text": "512 St Clair: No service between",
-              "language": "en"
-            }
-          ]
-        },
-        "descriptionText": {
-          "translation": [
-            {
-              "text": "512 St Clair: No service between St Clair Ave West at Oakwood Ave and Gunns Loop at St Clair Ave West due to a security incident. Shuttle buses are on the way.",
               "language": "en"
             }
           ]
@@ -542,6 +476,35 @@
           "translation": [
             {
               "text": "506 Carlton: Detour westbound via Parliament St, Dundas St E and Church St due to obstructed overhead wires.",
+              "language": "en"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "DevAPI-793D6136-25EB-4DFC-959E-50E2BD5DF6BA",
+      "alert": {
+        "informedEntity": [
+          {
+            "agencyId": "1",
+            "routeId": "304"
+          }
+        ],
+        "cause": "UNKNOWN_CAUSE",
+        "effect": "UNKNOWN_EFFECT",
+        "headerText": {
+          "translation": [
+            {
+              "text": "304 King: Detour via Parliament",
+              "language": "en"
+            }
+          ]
+        },
+        "descriptionText": {
+          "translation": [
+            {
+              "text": "304 King: Detour via Parliament St, Dundas St E and Broadview Ave due to a watermain break.",
               "language": "en"
             }
           ]
